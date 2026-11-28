@@ -70,7 +70,14 @@ def theme_page(t, cards):
   <meta property="og:url" content="{url}">
   <meta property="og:image" content="{BASE}assets/img/og/{t['slug']}.jpg">
   <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Illustration de la thématique {e(t['name'])}">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="David l’a fait">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{e(t['name'])} | David l’a fait">
+  <meta name="twitter:description" content="{e(desc)}">
+  <meta name="twitter:image" content="{BASE}assets/img/og/{t['slug']}.jpg">
+  <meta name="twitter:image:alt" content="Illustration de la thématique {e(t['name'])}">
   <link rel="icon" href="{p}assets/img/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="{p}assets/img/favicon-32.png"><link rel="apple-touch-icon" href="{p}assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="{p}assets/css/base.css">
   <link rel="stylesheet" href="{p}assets/css/style.css?v={REV}">

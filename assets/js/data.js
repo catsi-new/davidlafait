@@ -468,9 +468,9 @@ window.__SITE__ = {
    "status": "realise",
    "statusText": "RÉALISÉ",
    "tag": "Cannes · Anse Sainte-Anne · Île Sainte-Marguerite · Arrêté 238/2025",
-   "title": "Ici on s'ammarre sans abîmer les fonds",
-   "body": "Protéger la mer sans l'interdire: 30 bouées d'ammarrage sur 5 hectare visent à limiter les dommages aux fond marins.",
-   "impact": "Protéger la biodiversité par la beauté et l'amménagement concret plutôt que par des slogans punitifs.",
+   "title": "Ici on s'amarre sans abîmer les fonds",
+   "body": "Protéger la mer sans l'interdire: 30 bouées d'amarrage sur 5 hectares visent à limiter les dommages aux fonds marins.",
+   "impact": "Protéger la biodiversité par la beauté et l'aménagement concret plutôt que par des slogans punitifs.",
    "source": {
     "name": "Arrêté préfectoral 238/2025 (PDF)",
     "url": "https://www.cannes.com/_resource/Documents/Cadre%20de%20vie/S%C3%A9curit%C3%A9%20et%20pr%C3%A9vention/Les%20arr%C3%AAt%C3%A9s%20permanents/Mer%20et%20littoral/238-2025%20-%20Zone%20de%20mouillage%20et%20d'%C3%A9quipements%20l%C3%A9gers%20-%20ZMEL.pdf"
