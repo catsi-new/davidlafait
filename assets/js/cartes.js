@@ -49,7 +49,7 @@
   }
   function shareable(link) {
     return coarse.matches && navigator.share && navigator.canShare && window.File &&
-      navigator.canShare({ files: [new File([""], "test.png", { type: "image/png" })] }) && !!link;
+      navigator.canShare({ files: [new File([""], "test.png", { type: "image/png" })] }) && !!link && link.origin === location.origin;
   }
   document.addEventListener("pointerdown", function (event) {
     var link = event.target.closest ? event.target.closest("a.download") : null;
