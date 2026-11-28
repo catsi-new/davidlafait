@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   /* Données : assets/js/data.js, généré par build.py à partir de site.json. */
-  const CARD_REVISION = "20261122-labexpression";
+  const CARD_REVISION = "20261124-palais";
   const main = document.querySelector("main");
   const statusNode = document.getElementById("announcement");
   const SITE = window.__SITE__;
@@ -9,7 +9,7 @@
   const statusOrder = {"realise":0, "en-cours":1, "proposition":2};
   const cards = SITE.cards.slice().sort((a,b) => themes.findIndex(t=>t.slug===a.theme) - themes.findIndex(t=>t.slug===b.theme) || statusOrder[a.status]-statusOrder[b.status]);
   const themePage = slug => `thematiques/${slug}.html`;
-  const OLD = {"securite-justice":"securite-civisme","jeunesse-sport":"sport-jeunesse-excellence","sante-prevention":"sport-sante-prevention","solidarite-logement":"protection-femmes"};
+  const OLD = {"securite-justice":"securite-civisme","jeunesse-sport":"sport-jeunesse-excellence","sante-prevention":"sport-sante-prevention","solidarite-logement":"solidarite-autonomie"};
   const escape = value => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const normalize = value => value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
   const cardSearch = card => normalize(`${card.id} ${card.title} ${card.body} ${card.impact||""} ${card.tag}`);

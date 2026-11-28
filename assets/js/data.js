@@ -66,6 +66,24 @@ window.__SITE__ = {
    "name": "Premier pas dans la vie active",
    "image": "assets/img/themes/premier-pas-vie-active.webp",
    "fil": "Trouver sa place dans la vie active ne commence pas toujours par un entretien d’embauche. Renouer le contact, identifier ses compétences, construire un projet puis accéder à une formation ou à une expérience professionnelle : ces dispositifs répondent à différentes étapes du parcours, notamment pour les jeunes éloignés de l’emploi."
+  },
+  {
+   "slug": "solidarite-autonomie",
+   "name": "Solidarité, dignité et retour à l’autonomie",
+   "image": "assets/img/themes/solidarite-autonomie.webp",
+   "fil": "La vraie solidarité protège les personnes fragiles sans jamais les enfermer dans l’assistanat. À Cannes, l’épicerie sociale, l’accompagnement vers l’emploi et les services de Cannes Autonomie soutiennent chaque génération tout en préservant la liberté et le pouvoir d’agir. À l’échelle nationale, automatiser le versement des droits légitimes et garantir un socle de retraite et un minimum vieillesse à 1 000 € réconcilieront justice sociale et responsabilité."
+  },
+  {
+   "slug": "fonction-publique-agents",
+   "name": "400 000 postes en moins : les agents aux commandes",
+   "image": "assets/img/themes/fonction-publique-agents.webp",
+   "fil": "Plus de 400 000 postes en moins : et les agents dans tout ça ? La réforme ne se fera pas contre eux, mais avec eux. À Cannes, 711 agents proposent eux-mêmes des améliorations en cercles de qualité, et des agents en reconversion découvrent qu’ils peuvent bien plus qu’ils ne le croyaient. À l’échelle nationale, une vraie DRH de l’État et une responsabilité partagée redonneront du sens au métier."
+  },
+  {
+   "slug": "fonction-publique-terrain",
+   "name": "400 000 postes en moins : le temps rendu au terrain",
+   "image": "assets/img/themes/fonction-publique-terrain.webp",
+   "fil": "Plus de 400 000 postes en moins : qui fera le travail ? Les agents de terrain, libérés de la paperasse. À Cannes, des postes de bureau ont été réorientés vers l’accueil sans recrutement supplémentaire, et de nouveaux outils libèrent des jours entiers pour les contrôles sur place. À l’échelle nationale, ne pas remplacer une partie des départs permettra d’y parvenir sans aucun licenciement."
   }
  ],
  "cards": [
@@ -542,7 +560,7 @@ window.__SITE__ = {
    "tag": "CE QU’IL PROPOSE · Écologie · France",
    "title": "Fixer les objectifs, laisser choisir les solutions",
    "body": "David Lisnard propose que l’État fixe les objectifs environnementaux et laisse aux acteurs privés le choix des moyens.",
-   "impact": "L’État contrôlerait le respect des objectifs et organiserait leur réexamen régulier.",
+   "impact": "L’État contrôlera le respect des objectifs et organisera leur réexamen régulier.",
    "source": {
     "name": "Grand entretien · 26 octobre 2026",
     "url": "https://www.youtube.com/watch?v=VgDhTsIno2c&t=1952s"
@@ -1058,6 +1076,366 @@ window.__SITE__ = {
     "url": "https://www.youtube.com/watch?v=SdILU6uwqTs&t=1605s"
    },
    "file": "david-la-fait-fiche-ecart-500-euros"
+  },
+  {
+   "id": "epicerie-sociale",
+   "theme": "solidarite-autonomie",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Solidarité et autonomie · Cannes",
+   "title": "Faire ses courses, garder le choix",
+   "body": "À Cannes, les foyers admis à l’épicerie sociale choisissent leurs produits, proposés à 20 % de leur valeur.",
+   "impact": "Soulager le budget alimentaire sans choisir à la place des personnes. Garder l’habitude de s’occuper d’un budget.",
+   "source": {
+    "name": "Ville de Cannes · Facebook · Cannes Actus",
+    "url": "https://www.facebook.com/reel/330674362455802"
+   },
+   "file": "david-la-fait-fiche-epicerie-sociale"
+  },
+  {
+   "id": "ccas-insertion",
+   "theme": "solidarite-autonomie",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Solidarité et autonomie · Cannes",
+   "title": "De l’aide au retour à l’activité",
+   "body": "À Cannes, le CCAS suit les allocataires du RSA sans enfant mineur à charge, avec un contrat d’insertion et un suivi social.",
+   "impact": "Ne pas penser l’aide sans l’étape suivante : la formation ou l’emploi.",
+   "source": {
+    "name": "Ville de Cannes · CCAS",
+    "url": "https://www.cannes.com/fr/social-sante/solidarite/centre-communal-d-action-sociale-ccas.html"
+   },
+   "file": "david-la-fait-fiche-ccas-insertion"
+  },
+  {
+   "id": "domiciliation",
+   "theme": "solidarite-autonomie",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Solidarité et autonomie · Cannes",
+   "title": "Une adresse pour retrouver ses droits",
+   "body": "À Cannes, le CCAS propose une domiciliation et un accompagnement pour faciliter l’accès aux droits et aux démarches.",
+   "impact": "Lever un premier obstacle aux démarches et à la reconstruction d’un parcours.",
+   "source": {
+    "name": "Ville de Cannes · guide solidarité",
+    "url": "https://www.cannes.com/fr/social-sante/solidarite/personnes-demunies-ou-isolees.html"
+   },
+   "file": "david-la-fait-fiche-domiciliation"
+  },
+  {
+   "id": "maintien-domicile",
+   "theme": "solidarite-autonomie",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Solidarité et autonomie · Cannes",
+   "title": "Pouvoir continuer à vivre chez soi",
+   "body": "À Cannes, le CCAS propose aide à domicile, portage de repas et téléassistance pour les personnes âgées ou handicapées.",
+   "impact": "Préserver les habitudes, les liens et l’autonomie au quotidien.",
+   "source": {
+    "name": "Ville de Cannes · maintien à domicile",
+    "url": "https://www.cannes.com/fr/social-sante/seniors/aide-au-maintien-a-domicile.html"
+   },
+   "file": "david-la-fait-fiche-maintien-domicile"
+  },
+  {
+   "id": "residence-saint-louis",
+   "theme": "solidarite-autonomie",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Solidarité et autonomie · Cannes",
+   "title": "Un chez-soi adapté au cœur de Cannes",
+   "body": "À Cannes, la résidence autonomie Saint-Louis offre 96 appartements accessibles aux personnes à mobilité réduite.",
+   "impact": "Vieillir dans un logement à soi, sûr et lumineux, sans quitter la ville.",
+   "source": {
+    "name": "CannesWebTV · YouTube · 12 mai 2025",
+    "url": "https://www.youtube.com/watch?v=Y_SA8fR_7WM"
+   },
+   "file": "david-la-fait-fiche-residence-saint-louis"
+  },
+  {
+   "id": "pole-autonomie",
+   "theme": "solidarite-autonomie",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Solidarité et autonomie · Cannes",
+   "title": "Ne laisser personne seul face aux démarches",
+   "body": "En 2025, le Pôle Autonomie du CCAS de Cannes a accompagné 490 personnes handicapées dans leurs démarches.",
+   "impact": "Que le handicap ne devienne pas un obstacle administratif à l’autonomie.",
+   "source": {
+    "name": "Ville de Cannes · accessibilité 2025",
+    "url": "https://www.cannes.com/fr/index/actualites/annee-2026/novembre/cannes-poursuit-ses-efforts-pour-ameliorer-l-accessibilite.html"
+   },
+   "file": "david-la-fait-fiche-pole-autonomie"
+  },
+  {
+   "id": "palais-sans-abri",
+   "theme": "solidarite-autonomie",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Solidarité et autonomie · Cannes",
+   "title": "Le Palais des festivals ouvert aux sans-abri",
+   "body": "Au premier confinement, rien n’était prévu pour les sans-abri : la Ville leur ouvre le Palais des festivals et des congrès.",
+   "impact": "« Pour les protéger, pour leur apporter des soins, et pour éviter qu’eux-mêmes soient des vecteurs de contagion. »",
+   "source": {
+    "name": "Il se passe quelque chose · Facebook · 23 novembre 2026",
+    "url": "https://www.facebook.com/reel/1821416695571883"
+   },
+   "file": "david-la-fait-fiche-palais-sans-abri"
+  },
+  {
+   "id": "fondation-cara",
+   "theme": "solidarite-autonomie",
+   "status": "en-cours",
+   "statusText": "EN COURS",
+   "tag": "Solidarité et autonomie · Cannes",
+   "title": "Le mécénat au service des jeunes fragiles",
+   "body": "Avec le programme CARA, la Fondation Cannes mobilise 370 000 € de dons privés sur 3 ans pour 9 projets jeunesse.",
+   "impact": "Agir contre le décrochage et le harcèlement scolaire sans argent public.",
+   "source": {
+    "name": "Cap Public · État-providence",
+    "url": "https://x.com/cappublic2027/article/2096128358694203542"
+   },
+   "file": "david-la-fait-fiche-fondation-cara"
+  },
+  {
+   "id": "versement-automatique",
+   "theme": "solidarite-autonomie",
+   "status": "proposition",
+   "statusText": "PROPOSITION",
+   "tag": "CE QU’IL PROPOSE · Solidarité et autonomie · France",
+   "title": "Verser les aides sans paperasse",
+   "body": "David Lisnard propose de verser d’office toute prestation dont l’éligibilité est vérifiable dans les données existantes.",
+   "impact": "Supprimer la demande annuelle et réduire le non-recours, estimé à 30 à 50 % des prestations.",
+   "source": {
+    "name": "Nouvelle Énergie · Livre noir de la bureaucratie, p. 19",
+    "url": "https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf#page=19"
+   },
+   "file": "david-la-fait-fiche-versement-automatique"
+  },
+  {
+   "id": "handicap-demarches",
+   "theme": "solidarite-autonomie",
+   "status": "proposition",
+   "statusText": "PROPOSITION",
+   "tag": "CE QU’IL PROPOSE · Solidarité et autonomie · France",
+   "title": "Des démarches qui viennent à la personne",
+   "body": "Pour les personnes lourdement handicapées, David Lisnard propose que le service se déplace ou que la démarche passe en ligne.",
+   "impact": "Ne plus exiger une présence en mairie impossible pour certaines personnes.",
+   "source": {
+    "name": "Nouvelle Énergie · Livre noir de la bureaucratie, p. 19",
+    "url": "https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf#page=19"
+   },
+   "file": "david-la-fait-fiche-handicap-demarches"
+  },
+  {
+   "id": "socle-retraite",
+   "theme": "solidarite-autonomie",
+   "status": "proposition",
+   "statusText": "PROPOSITION",
+   "tag": "CE QU’IL PROPOSE · Solidarité et autonomie · France",
+   "title": "Un socle de retraite garanti dès 65 ans",
+   "body": "David Lisnard propose de garder une pension minimale par répartition, versée sans condition à tous les retraités dès 65 ans.",
+   "impact": "Avec le minimum vieillesse, assurer à chacun au moins 1 000 € par mois, même après une carrière hachée.",
+   "source": {
+    "name": "Nouvelle Énergie · Réussir une nouvelle ambition française",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+   },
+   "file": "david-la-fait-fiche-socle-retraite"
+  },
+  {
+   "id": "fp-methode",
+   "theme": "fonction-publique-agents",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Agents aux commandes · Cannes",
+   "title": "Écouter, mesurer, corriger depuis 2014",
+   "body": "À Cannes, audits, contrôle de gestion, formation des cadres et cercles de qualité se succèdent depuis 2014.",
+   "impact": "« Ce qui se mesure s’anime » : partir du terrain, faire confiance, puis corriger.",
+   "source": {
+    "name": "La fabrique du discours · X · août 2026",
+    "url": "https://x.com/cappublic2027/status/2091754259599552851"
+   },
+   "file": "david-la-fait-fiche-fp-methode"
+  },
+  {
+   "id": "fp-cercles",
+   "theme": "fonction-publique-agents",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Agents aux commandes · Cannes",
+   "title": "711 agents en cercles de qualité",
+   "body": "À Cannes, des agents de tous métiers se réunissent pour repérer ce qui coince dans leur service et proposer des solutions.",
+   "impact": "Une démarche participative : les propositions retenues deviennent un plan d’actions.",
+   "source": {
+    "name": "Ville de Cannes · Rapport d’activité 2024",
+    "url": "https://cannes.com/_resource/Documents/Mairie/Espace%20com/Cannes%20Data/Rapport%20d'activit%C3%A9%20des%20servcices.pdf"
+   },
+   "file": "david-la-fait-fiche-fp-cercles"
+  },
+  {
+   "id": "fp-reconversion",
+   "theme": "fonction-publique-agents",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Agents aux commandes · Cannes",
+   "title": "Changer de métier sans quitter la Ville",
+   "body": "À Cannes, sur 30 agents en reconversion pour raison médicale, 24 ont trouvé un nouveau poste.",
+   "impact": "« Ils découvrent qu’ils en ont bien plus que ce qu’ils croient », selon la responsable de la formation.",
+   "source": {
+    "name": "La Lettre du cadre",
+    "url": "https://www.lettreducadre.fr/article/reclassement-anticipez-on-vous-dit.44950"
+   },
+   "file": "david-la-fait-fiche-fp-reconversion"
+  },
+  {
+   "id": "fp-proprete",
+   "theme": "fonction-publique-agents",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Agents aux commandes · Cannes",
+   "title": "« Le regard des gens change »",
+   "body": "À Cannes, la Trot’Tri’Net, mi-trottinette, mi-chariot, aide les agents de la Propreté à ramasser et trier avec moins d’efforts.",
+   "impact": "« Les gens viennent nous poser des questions ou nous ramener des déchets », raconte Cédric Boucourt.",
+   "source": {
+    "name": "Cannes Soleil · novembre 2026, p. 16",
+    "url": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannesoleil/cannes%20soleil%20novembre%202026.pdf#page=16"
+   },
+   "file": "david-la-fait-fiche-fp-proprete"
+  },
+  {
+   "id": "fp-cercles-partout",
+   "theme": "fonction-publique-agents",
+   "status": "en-cours",
+   "statusText": "EN COURS",
+   "tag": "Agents aux commandes · Cannes",
+   "title": "Des cercles de qualité dans chaque service",
+   "body": "Depuis juin 2026, un marché étend les cercles de qualité à toute la collectivité. Le déploiement reste à mener.",
+   "impact": "Objectif : un plan d’actions construit avec les agents pour chaque direction.",
+   "source": {
+    "name": "Ville de Cannes · avis de marché, juin 2026",
+    "url": "https://www.marchesonline.com/appels-offres/avis/accompagnement-a-la-mise-en-oeuvre-des-cercles-qualit/ao-9617419-2"
+   },
+   "file": "david-la-fait-fiche-fp-cercles-partout"
+  },
+  {
+   "id": "fp-drh-etat",
+   "theme": "fonction-publique-agents",
+   "status": "proposition",
+   "statusText": "PROPOSITION",
+   "tag": "CE QU’IL PROPOSE · Agents aux commandes · France",
+   "title": "Un DRH pour l’État",
+   "body": "David Lisnard nommera un DRH de l’État chargé de repérer les talents et les agents motivés.",
+   "impact": "Un management participatif sur le terrain pourra valoriser les fonctionnaires de proximité.",
+   "source": {
+    "name": "Nouvelle Énergie · JDNews, octobre 2026",
+    "url": "https://www.unenouvelleenergie.fr/david-lisnard-redresser-la-france-ne-se-resume-pas-a-un-slogan/"
+   },
+   "file": "david-la-fait-fiche-fp-drh-etat"
+  },
+  {
+   "id": "fp-salaires",
+   "theme": "fonction-publique-agents",
+   "status": "proposition",
+   "statusText": "PROPOSITION",
+   "tag": "CE QU’IL PROPOSE · Agents aux commandes · France",
+   "title": "Moins de bureaux, de meilleurs salaires sur le terrain",
+   "body": "Les économies de dépenses publiques iront à 60 % au salaire des actifs, à 20 % à la baisse des impôts de production et à 20 % à l’État.",
+   "impact": "Un État recentré sur l’essentiel, avec des agents de terrain enfin mieux rémunérés.",
+   "source": {
+    "name": "Programme Nouvelle Énergie · Règle des 60/20/20 oct. 2026",
+    "url": "https://www.unenouvelleenergie.fr/questions/que-ferait-david-lisnard-des-200-milliards-d-economies/"
+   },
+   "file": "david-la-fait-fiche-fp-salaires"
+  },
+  {
+   "id": "fp-effectifs",
+   "theme": "fonction-publique-terrain",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Temps rendu au terrain · Cannes",
+   "title": "Moins d’agents, des comptes sains",
+   "body": "À Cannes, les effectifs sont passés de 2 565 à 2 331 équivalents temps plein entre 2016 et 2020, soit −9,1 %.",
+   "impact": "Situation financière jugée satisfaisante. Une partie de la baisse vient de transferts vers l’agglomération.",
+   "source": {
+    "name": "Chambre régionale des comptes · 2023",
+    "url": "https://www.ccomptes.fr/sites/default/files/2023-10/PAR2023-0137.pdf"
+   },
+   "file": "david-la-fait-fiche-fp-effectifs"
+  },
+  {
+   "id": "fp-accueil",
+   "theme": "fonction-publique-terrain",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Temps rendu au terrain · Cannes",
+   "title": "Des bureaux vers l’accueil, sans recruter",
+   "body": "À Cannes, des postes ont été réorientés vers l’accueil, le téléphone, les courriers et les démarches en ligne.",
+   "impact": "« Sans recrutement supplémentaire, nous avons ainsi réorienté des postes de travail », A. Sunsero, DGA.",
+   "source": {
+    "name": "Cannes Soleil · février 2022, p. 27",
+    "url": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannesoleil/Archives%20Cannesoleil/Cannesoleil%20-%20Ann%C3%A9e%202022/N%C2%B0223%20-%20F%C3%A9vrier%202022.pdf#page=27"
+   },
+   "file": "david-la-fait-fiche-fp-accueil"
+  },
+  {
+   "id": "fp-rapports",
+   "theme": "fonction-publique-terrain",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Temps rendu au terrain · Cannes",
+   "title": "Contrôler plus vite (x10), agir sur le terrain",
+   "body": "À Cannes, plages, tennis ou Palais des festivals sont gérés par des entreprises qui rendent chaque année un rapport à la Ville.",
+   "impact": "Leur analyse prend 4 heures au lieu de 3 jours. Le temps gagné sert aux contrôles sur place.",
+   "source": {
+    "name": "Banque des Territoires · avril 2026",
+    "url": "https://numerique360.banquedesterritoires.fr/gouvernance-socles-technologiques/retours-experiences/lia-au-service-de-lanalyse-des-rapports-de-delegataires-lexperience-de-la-ville-de-cannes-06/"
+   },
+   "file": "david-la-fait-fiche-fp-rapports"
+  },
+  {
+   "id": "fp-afnor",
+   "theme": "fonction-publique-terrain",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Temps rendu au terrain · Cannes",
+   "title": "Accueil des usagers : 1er prix national",
+   "body": "Testée par des « usagers mystères », Cannes remporte pour la 3e fois le 1er prix AFNOR des villes de plus de 50 000 habitants.",
+   "impact": "Zéro serveur vocal (« tapez 1, tapez 2 ») : un agent humain répond directement à chaque appel.",
+   "source": {
+    "name": "Nouvelle Énergie · novembre 2024",
+    "url": "https://www.unenouvelleenergie.fr/testee-par-des-usagers-mysteres-la-mairie-de-cannes-remporte-le-premier-prix-du-trophee-afnor-pour-la-troisieme-fois/"
+   },
+   "file": "david-la-fait-fiche-fp-afnor"
+  },
+  {
+   "id": "fp-paperasse",
+   "theme": "fonction-publique-terrain",
+   "status": "proposition",
+   "statusText": "PROPOSITION",
+   "tag": "CE QU’IL PROPOSE · Temps rendu au terrain · France",
+   "title": "Moins de paperasse, plus de terrain",
+   "body": "David Lisnard ramènera la part des tâches administratives de 33 % à 25 %, le niveau allemand.",
+   "impact": "450 000 fonctionnaires pourront ainsi passer des bureaux au terrain.",
+   "source": {
+    "name": "Nouvelle Énergie · programme",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/"
+   },
+   "file": "david-la-fait-fiche-fp-paperasse"
+  },
+  {
+   "id": "fp-400000",
+   "theme": "fonction-publique-terrain",
+   "status": "proposition",
+   "statusText": "PROPOSITION",
+   "tag": "CE QU’IL PROPOSE · Temps rendu au terrain · France",
+   "title": "Moins de bureaux, plus de services essentiels",
+   "body": "Plus de 400 000 postes seront supprimés, en réduisant d’abord les tâches administratives.",
+   "impact": "Jusqu’à 300 000 agents seront redéployés sur le terrain : soins, écoles, tribunaux et prisons.",
+   "source": {
+    "name": "Nouvelle Énergie · 28 octobre 2026",
+    "url": "https://www.unenouvelleenergie.fr/david-lisnard-sur-cnews-et-europe-1-je-ne-suis-pas-candidat-pour-un-poste-je-viens-pour-redresser-le-pays/"
+   },
+   "file": "david-la-fait-fiche-fp-400000"
   }
  ],
  "site": {
