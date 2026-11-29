@@ -155,7 +155,7 @@ h2,.page-title,.footer-brand,.detail-copy h1{letter-spacing:0;font-weight:900}
 .prose ul.statuts{list-style:none;padding-left:0}
 /* Lot C : pages statiques, pages des cartes */
 .card-open{display:block}
-.intro-summary{margin-top:var(--s4);max-width:62ch;font-size:var(--text-sm)}
+.home-summary{max-width:68ch}
 .card-text h3 a{color:inherit;text-decoration-color:var(--line);text-underline-offset:.2em}
 .card-text h3 a:hover{color:var(--blue)}
 .detail-copy .card-source{margin-top:var(--s6);font-size:var(--text-sm)}

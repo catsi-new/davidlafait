@@ -286,7 +286,7 @@ def about_page():
 # ---------- Accueil ----------
 HOME_TITLE = 'David Lisnard : réalisations à Cannes et propositions | David l’a fait'
 HOME_DESC = f'Ce que David Lisnard a réalisé à Cannes et ce qu’il propose pour la France : {N} cartes illustrées par thématique, chacune avec sa source.'
-HOME_SUMMARY = f'Ce site rassemble {N} cartes illustrées sur les réalisations de David Lisnard à Cannes et ses propositions pour la France, classées en {M} thématiques. Chaque carte indique son statut (réalisé, en cours, proposition) et cite sa source. Initiative indépendante, non officielle.'
+HOME_SUMMARY = f'Ce site rassemble {N} cartes illustrées sur les réalisations de David Lisnard à Cannes et ses propositions pour la France, classées en {M} thématiques. Chaque carte indique son statut et cite sa source : choisissez une thématique et suivez le fil, du réalisé à la proposition. D’autres thématiques sont en préparation.'
 def home_page():
     tiles = ''.join(f'''<li data-slug="{t['slug']}"><a class="theme-tile" href="/thematiques/{t['slug']}"><img src="/{t['image'].lstrip('/')}?v={REV}" width="600" height="600" alt="" loading="{'eager' if i < 4 else 'lazy'}"><span class="tile-arrow" aria-hidden="true">↗</span><span class="tile-label">{e(t['name'])}<span class="tile-count">{len(theme_cards(t['slug']))} carte{'s' if len(theme_cards(t['slug'])) > 1 else ''}</span></span></a></li>''' for i, t in enumerate(THEMES))
     ld = {"@context": "https://schema.org", "@graph": [
@@ -295,9 +295,9 @@ def home_page():
         {"@type": "WebPage", "@id": BASE, "url": BASE, "name": HOME_TITLE, "description": HOME_DESC, "inLanguage": "fr-FR",
          "dateModified": HOME_DATE, "isPartOf": {"@id": BASE + "#site"}, "about": {"@type": "Person", "name": "David Lisnard"},
          "image": f"{ROOT}/assets/img/og/accueil.jpg"}]}
-    main = f'''<section class="intro"><div class="intro-text"><h1>Des réalisations, des propositions et les sources pour comprendre.</h1><p class="intro-summary">{e(HOME_SUMMARY)}</p><p class="principle">Un fait documenté. Un fil logique. Les liens pour approfondir.</p></div><img class="david" src="/assets/img/david-lisnard.webp" width="440" height="499" alt="David Lisnard"></section>
+    main = f'''<section class="intro"><div class="intro-text"><h1>Des réalisations, des propositions et les sources pour comprendre.</h1><p class="principle">Un fait documenté. Un fil logique. Les liens pour approfondir.</p></div><img class="david" src="/assets/img/david-lisnard.webp" width="440" height="499" alt="David Lisnard"></section>
       <section aria-labelledby="themes-title"><div class="section-head"><h2 id="themes-title">Les thématiques</h2>{search("Rechercher un sujet…")}</div><ul class="theme-grid">{tiles}</ul><div id="theme-empty" hidden>{empty("Aucune thématique trouvée", "Essayez un autre mot ou effacez la recherche.")}</div></section>
-      <div class="home-note"><div><p>Choisissez une thématique et suivez le fil, du réalisé à la proposition.</p><p>D’autres thématiques sont en préparation. Revenez bientôt suivre le fil.</p><p>Mis à jour le <time datetime="{HOME_DATE}">{dates_lib.fr_date(HOME_DATE)}</time>.</p></div><a href="/cartes">Voir les {N} cartes ↗</a></div>'''
+      <div class="home-note"><div><p class="home-summary">{e(HOME_SUMMARY)}</p><p>Mis à jour le <time datetime="{HOME_DATE}">{dates_lib.fr_date(HOME_DATE)}</time>.</p></div><a href="/cartes">Voir les {N} cartes ↗</a></div>'''
     return page(title=HOME_TITLE, desc=HOME_DESC, url=BASE, ld=ld, main=main, nav='home', fonts=True,
                 og_title='David l’a fait', og_desc='Ce qu’il a fait. Ce qu’il propose. Des cartes illustrées et les sources pour comprendre.',
                 scripts=('data', 'app', 'cartes'),
