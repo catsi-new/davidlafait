@@ -13,7 +13,7 @@ lines = ["# David l'a fait", "",
          "", "## Thématiques"]
 for t in data['themes']:
     d = desc[t['slug']].rstrip('.')
-    lines.append(f"- [{t['name']}]({base}/thematiques/{t['slug']}) : {d[0].lower() + d[1:]}.")
+    lines.append(f"- [{t['name']}]({base}/thematiques/{t['slug']}) : {d if d.startswith('David') else d[0].lower() + d[1:]}{'' if d.endswith('.') else '.'}")
 lines += ["", "## Autres pages",
           f"- [Toutes les cartes]({base}/cartes) : les cartes classées par statut",
           f"- [Notre démarche]({base}/a-propos) : statuts, sources, indépendance", ""]
