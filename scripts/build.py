@@ -89,7 +89,7 @@ def filters(cards):
 def theme_page(t, cards):
     url = f'{ROOT}/thematiques/{t["slug"]}'
     desc = DESC[t['slug']]
-    h1 = f'Que propose David Lisnard pour {SUJ[t["slug"]]} ?'
+    h1 = f'Que propose David Lisnard pour {SUJ[t["slug"]]}\u00a0?'
     title = page_title(h1)
     og = f'{ROOT}/assets/img/og/{t["slug"]}.jpg'
     iso = theme_date(t['slug'])
