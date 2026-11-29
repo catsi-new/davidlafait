@@ -1,17 +1,40 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "davidlafait\\.vercel\\.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "davidlafait\\.vercel\\.app"
+        }
+      ],
       "destination": "https://www.davidlafait.fr/",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "davidlafait\\.vercel\\.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "davidlafait\\.vercel\\.app"
+        }
+      ],
       "destination": "https://www.davidlafait.fr/:path*",
       "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(css|js|fonts)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }

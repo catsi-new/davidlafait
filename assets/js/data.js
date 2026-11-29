@@ -1440,6 +1440,9 @@ window.__SITE__ = {
  ],
  "site": {
   "url": "https://www.davidlafait.fr/",
-  "adhesion": "https://soutenir.unenouvelleenergie.fr/p/HSQY26M9"
+  "adhesion": "https://soutenir.unenouvelleenergie.fr/p/HSQY26M9",
+  "rev": "20261129-seo-b",
+  "updated": "2026-11-28",
+  "updatedText": "28 novembre 2026"
  }
 };
