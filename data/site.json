@@ -1,5 +1,4 @@
-/* Généré par build.py à partir de site.json. */
-window.__SITE__ = {
+{
  "themes": [
   {
    "slug": "instruction",
@@ -84,6 +83,12 @@ window.__SITE__ = {
    "name": "400 000 postes en moins : le temps rendu au terrain",
    "image": "assets/img/themes/fonction-publique-terrain.webp",
    "fil": "Plus de 400 000 postes en moins : qui fera le travail ? Les agents de terrain, libérés de la paperasse. À Cannes, des postes de bureau ont été réorientés vers l’accueil sans recrutement supplémentaire, et de nouveaux outils libèrent des jours entiers pour les contrôles sur place. À l’échelle nationale, ne pas remplacer une partie des départs permettra d’y parvenir sans aucun licenciement."
+  },
+  {
+   "slug": "entreprendre-accompagne",
+   "name": "Entreprendre et être accompagné",
+   "image": "assets/img/themes/entreprendre-accompagne.webp",
+   "fil": "Chaque idée mérite sa chance, quels que soient l’âge ou le parcours. À Cannes, étudiants, jeunes créateurs et entrepreneures sont hébergés, conseillés et financés. En France, une première année sans charges permettra à chacun et à chacune de se lancer."
   }
  ],
  "cards": [
@@ -128,7 +133,7 @@ window.__SITE__ = {
    "impact": "Consolider la lecture et l’écriture dès les premières années, avant que les retards ne s’installent.",
    "source": {
     "name": "Mairie de Cannes · Rentrée scolaire 2026-2027",
-    "url": "https://cannes.com/fr/dossiers-cannes-com/annee-2026/rentree-scolaire-2026-2027/les-actions-initiees-sur-le-temps-periscolaire.html"
+    "url": "https://www.cannes.com/fr/dossiers-cannes-com/annee-2026/rentree-scolaire-2026-2027/les-actions-initiees-sur-le-temps-periscolaire.html"
    },
    "file": "david-la-fait-fiche-coup-de-pouce-lecture"
   },
@@ -1268,7 +1273,7 @@ window.__SITE__ = {
    "impact": "Une démarche participative : les propositions retenues deviennent un plan d’actions.",
    "source": {
     "name": "Ville de Cannes · Rapport d’activité 2024",
-    "url": "https://cannes.com/_resource/Documents/Mairie/Espace%20com/Cannes%20Data/Rapport%20d'activit%C3%A9%20des%20servcices.pdf"
+    "url": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannes%20Data/Rapport%20d'activit%C3%A9%20des%20servcices.pdf"
    },
    "file": "david-la-fait-fiche-fp-cercles"
   },
@@ -1436,6 +1441,111 @@ window.__SITE__ = {
     "url": "https://www.unenouvelleenergie.fr/david-lisnard-sur-cnews-et-europe-1-je-ne-suis-pas-candidat-pour-un-poste-je-viens-pour-redresser-le-pays/"
    },
    "file": "david-la-fait-fiche-fp-400000"
+  },
+  {
+   "id": "ent-hebergement",
+   "theme": "entreprendre-accompagne",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Entreprendre · Cannes",
+   "title": "Héberger et accompagner les créateurs d’entreprise",
+   "body": "À Cannes, le campus Bastide Rouge – Georges Méliès accueille près d’une cinquantaine d’entreprises et affiche complet ou presque.",
+   "impact": "Startups, jeunes talents et porteurs de projets y trouvent formation, hébergement, équipements et accompagnement.",
+   "source": {
+    "name": "Nouvelle Énergie · 7 avril 2026",
+    "url": "https://www.unenouvelleenergie.fr/le-campus-bastide-rouge-georges-melies-moteur-dinnovation-et-dentrepreneuriat/"
+   },
+   "file": "david-la-fait-fiche-ent-hebergement"
+  },
+  {
+   "id": "ent-partenaires",
+   "theme": "entreprendre-accompagne",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Entreprendre · Cannes Lérins",
+   "title": "23 partenaires pour accompagner les créateurs",
+   "body": "23 partenaires accompagnent les créateurs, dont Cannes Is Up (French Tech), les Premières Sud (femmes) et la Mission Locale (jeunes).",
+   "impact": "Un accompagnement personnalisé, de l’idée au financement, inclus dans l’hébergement.",
+   "source": {
+    "name": "Guide de l’accompagnement entrepreneurial · 2025 · p. 6",
+    "url": "https://bastiderouge.com/wp-content/uploads/2025/03/Guide-Accompagnement-entrepreneurial.pdf#page=6"
+   },
+   "file": "david-la-fait-fiche-ent-partenaires"
+  },
+  {
+   "id": "ent-adie",
+   "theme": "entreprendre-accompagne",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Entreprendre · Cannes Lérins",
+   "title": "Un microcrédit pour lancer son activité",
+   "body": "En 2021, l’Adie a financé 47 entrepreneurs de l’agglomération Cannes Lérins pour 282400 €, un partenariat engagé depuis 2017.",
+   "impact": "Cette année-là, 148 porteurs de projet ont aussi bénéficié d’une orientation personnalisée.",
+   "source": {
+    "name": "Adie · Cannes Pays de Lérins",
+    "url": "https://www.adie.org/devenir-partenaire/provence-alpes-cote-d-azur/cannes-pays-de-lerins/"
+   },
+   "file": "david-la-fait-fiche-ent-adie"
+  },
+  {
+   "id": "ent-campus",
+   "theme": "entreprendre-accompagne",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Entreprendre · Cannes",
+   "title": "Étudier à côté des startups",
+   "body": "À Cannes La Bocca, le campus Georges Méliès accueille 1 200 étudiants sur le même site que la cité des entreprises.",
+   "impact": "Un modèle associant enseignement, recherche et entrepreneuriat, classé en 2022 parmi 25 lieux d’innovation en France.",
+   "source": {
+    "name": "Guide de l’accompagnement entrepreneurial · 2025 · p. 2",
+    "url": "https://bastiderouge.com/wp-content/uploads/2025/03/Guide-Accompagnement-entrepreneurial.pdf#page=2"
+   },
+   "file": "david-la-fait-fiche-ent-campus"
+  },
+  {
+   "id": "ent-waicf",
+   "theme": "entreprendre-accompagne",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Entreprendre · Cannes",
+   "title": "Un festival mondial de l’IA ouvert aux startups",
+   "body": "Lancé à l’initiative de la Mairie de Cannes et de ses partenaires, le World AI Cannes Festival a réuni en 2025 plus de 100 startups.",
+   "impact": "Un concours est réservé aux startups, et plus de 80 investisseurs se retrouvent lors de l’Investors Summit.",
+   "source": {
+    "name": "RX France · bilan WAICF 2025 · février 2025",
+    "url": "https://www.rxglobal.fr/sites/default/files/2025-02/CP_WAICF2025_Bilan_VF.pdf"
+   },
+   "file": "david-la-fait-fiche-ent-waicf"
+  },
+  {
+   "id": "ent-women-tech",
+   "theme": "entreprendre-accompagne",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Entreprendre · Cannes",
+   "title": "Mettre à l’honneur les femmes de la tech",
+   "body": "En 2022, David Lisnard a remis les trophées Women In Tech Sud à quatre finalistes : startupeuse, chercheuse, salariée, experte IA.",
+   "impact": "Le concours met en lumière les femmes de la tech, en France et dans la région, pour encourager celles qui veulent entreprendre.",
+   "source": {
+    "name": "Nouvelle Énergie · 14 avril 2022",
+    "url": "https://www.unenouvelleenergie.fr/david-lisnard-remet-les-trophees-aux-4-finalistes-de-women-in-tech-sud/"
+   },
+   "file": "david-la-fait-fiche-ent-women-tech"
+  },
+  {
+   "id": "ent-exoneration",
+   "theme": "entreprendre-accompagne",
+   "status": "proposition",
+   "statusText": "PROPOSITION",
+   "tag": "CE QU’IL PROPOSE · Entreprendre · France",
+   "title": "Exonérer les entreprises nouvelles la première année",
+   "body": "David Lisnard propose d’exonérer toute entreprise nouvelle de cotisations URSSAF et de CFE pendant ses douze premiers mois.",
+   "impact": "Ensuite, les cotisations seront calculées sur les revenus effectivement perçus, sans minimum forfaitaire avant la troisième année.",
+   "source": {
+    "name": "Livre noir de la bureaucratie · p. 7",
+    "url": "https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf#page=7"
+   },
+   "file": "david-la-fait-fiche-ent-exoneration"
   }
  ],
  "site": {
@@ -1445,4 +1555,4 @@ window.__SITE__ = {
   "updated": "2026-11-28",
   "updatedText": "28 novembre 2026"
  }
-};
+}

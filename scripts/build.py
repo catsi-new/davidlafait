@@ -30,6 +30,8 @@ a = ap.parse_args()
 SITE, REV = a.site, a.rev
 HERE = os.path.dirname(os.path.abspath(a.data))
 data = json.load(open(a.data))
+_miss = [c['id'] for c in data['cards'] if not os.path.exists(f"{SITE}/assets/img/og/cartes/{c['file']}.jpg")]
+if _miss: sys.exit('Images de partage manquantes (lancer scripts/og_cartes.py) : ' + ', '.join(_miss))
 data['site']['rev'] = REV
 BASE = data['site']['url']            # https://www.davidlafait.fr/
 ROOT = BASE.rstrip('/')
@@ -248,7 +250,7 @@ def card_page(c):
       </article>
       <a class="back back-bottom" href="/thematiques/{t['slug']}">← {e(t['name'])}</a>'''
     return page(title=title, desc=desc, url=url, ld=ld, main=main, nav='fiches', og_type='article',
-                og=(png, 1080, 1620, f'{c["title"]}. Statut : {c["statusText"]}.'))
+                og=(f'{ROOT}/assets/img/og/cartes/{c["file"]}.jpg', 1200, 630, f'{c["title"]}. Statut : {c["statusText"]}.'))
 
 # ---------- Les cartes ----------
 CARTES_TITLE = 'Les cartes à partager | David l’a fait'

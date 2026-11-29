@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.davidlafait.fr/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://www.davidlafait.fr/cartes</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/cartes</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://www.davidlafait.fr/a-propos</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://www.davidlafait.fr/thematiques/instruction</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/thematiques/instruction</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://www.davidlafait.fr/thematiques/sport-pratique-libre</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://www.davidlafait.fr/thematiques/sport-sante-prevention</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://www.davidlafait.fr/thematiques/sport-jeunesse-excellence</loc><lastmod>2026-11-18</lastmod></url>
@@ -15,11 +15,12 @@
   <url><loc>https://www.davidlafait.fr/thematiques/innovation-spatial-souverainete</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://www.davidlafait.fr/thematiques/premier-pas-vie-active</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://www.davidlafait.fr/thematiques/solidarite-autonomie</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://www.davidlafait.fr/thematiques/fonction-publique-agents</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/thematiques/fonction-publique-agents</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://www.davidlafait.fr/thematiques/fonction-publique-terrain</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/thematiques/entreprendre-accompagne</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://www.davidlafait.fr/cartes/instruction</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://www.davidlafait.fr/cartes/lecture-civisme</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://www.davidlafait.fr/cartes/coup-de-pouce-lecture</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/cartes/coup-de-pouce-lecture</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://www.davidlafait.fr/cartes/certificat-fin-primaire</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://www.davidlafait.fr/cartes/autonomie-etablissements</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://www.davidlafait.fr/cartes/skatepark-roseraie</loc><lastmod>2026-11-18</lastmod></url>
@@ -95,7 +96,7 @@
   <url><loc>https://www.davidlafait.fr/cartes/handicap-demarches</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.davidlafait.fr/cartes/socle-retraite</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.davidlafait.fr/cartes/fp-methode</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://www.davidlafait.fr/cartes/fp-cercles</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/cartes/fp-cercles</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://www.davidlafait.fr/cartes/fp-reconversion</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.davidlafait.fr/cartes/fp-proprete</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.davidlafait.fr/cartes/fp-cercles-partout</loc><lastmod>2026-11-28</lastmod></url>
@@ -107,4 +108,11 @@
   <url><loc>https://www.davidlafait.fr/cartes/fp-afnor</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.davidlafait.fr/cartes/fp-paperasse</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.davidlafait.fr/cartes/fp-400000</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/cartes/ent-hebergement</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/cartes/ent-partenaires</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/cartes/ent-adie</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/cartes/ent-campus</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/cartes/ent-waicf</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/cartes/ent-women-tech</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.davidlafait.fr/cartes/ent-exoneration</loc><lastmod>2026-11-29</lastmod></url>
 </urlset>
