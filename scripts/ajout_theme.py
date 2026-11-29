@@ -63,6 +63,8 @@ if a.dry_run: sys.exit(0)
 run = lambda *cmd: subprocess.run(cmd, check=True, capture_output=True, text=True).stdout
 for c in cards: run(sys.executable, f'{HERE}/prepare_assets.py', 'card', os.path.join(LOT, c['file'] + '.png'), SITE)
 run(sys.executable, f'{HERE}/prepare_assets.py', 'theme', vign[0], slug, SITE)
+# images de partage 1200×630 des nouvelles cartes (lues par build.py)
+run(sys.executable, f'{HERE}/og_cartes.py', '--site', SITE, '--data', os.path.join(LOT, 'theme.json'), '--only', *[c['id'] for c in cards])
 # 3. données
 theme = {'slug': slug, 'name': t['name'], 'image': f'assets/img/themes/{slug}.webp', 'fil': t['fil']}
 pos = len(data['themes']) if not spec.get('apres') else [x['slug'] for x in data['themes']].index(spec['apres']) + 1
@@ -84,7 +86,7 @@ changed = sorted(l[3:] for l in st)
 attendus = {f'thematiques/{slug}.html', f'assets/img/themes/{slug}.webp', f'assets/img/og/{slug}.jpg',
             'index.html', 'cartes.html', 'sitemap.xml', 'llms.txt', 'data/dates.json', 'data/site.json',
             'data/descriptions-thematiques.json', 'data/sujets-thematiques.json', 'assets/js/data.js'}
-for c in cards: attendus |= {f'cartes/{c["id"]}.html', f'assets/cards/{c["file"]}.png', f'assets/cards/{c["file"]}.webp'}
+for c in cards: attendus |= {f'cartes/{c["id"]}.html', f'assets/cards/{c["file"]}.png', f'assets/cards/{c["file"]}.webp', f'assets/img/og/cartes/{c["file"]}.jpg'}
 ok_re = re.compile(r'assets/js/data\.[0-9a-f]+\.js$')
 autres = [f for f in changed if f not in attendus and not ok_re.match(f)]
 print(f'{len(changed)} fichiers modifiés ou créés.')
