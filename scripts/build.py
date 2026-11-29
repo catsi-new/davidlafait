@@ -188,7 +188,7 @@ def theme_page(t, cards):
          "mainEntity": {"@type": "ItemList", "name": t['name'], "numberOfItems": len(cards), "itemListElement": [
              {"@type": "ListItem", "position": i + 1, "name": c['title'], "url": f'{ROOT}/cartes/{c["id"]}', "image": f'{ROOT}/assets/cards/{c["file"]}.png'} for i, c in enumerate(cards)]}},
         crumbs(url, (t['name'], url))]}
-    main = f'''<a class="back" href="/">← Retour aux thématiques</a>
+    main = f'''<a class="back back-home" href="/">Retour aux thématiques</a>
       <section class="theme-intro">
         <div class="theme-intro-text"><p class="eyebrow">{e(t['name'])} · {len(cards)} cartes</p><h1 class="page-title">{e(h1)}</h1><p class="fil">{e(t['fil'])}</p><p class="fil-note">Chaque carte renvoie à sa source. Mis à jour le <time datetime="{iso}">{dates_lib.fr_date(iso)}</time>.</p></div>
         <img class="david" src="/assets/img/david-lisnard.webp" width="440" height="499" alt="David Lisnard">
@@ -196,7 +196,7 @@ def theme_page(t, cards):
       {filters(cards)}
       <div class="cards-grid">{grid}</div>
       <details class="cards-texts"><summary>Lire le texte des cartes</summary>{texts}</details>
-      <a class="back back-bottom" href="/">← Retour aux thématiques</a>'''
+      <a class="back back-home back-bottom" href="/">Retour aux thématiques</a>'''
     return page(title=title, desc=desc, url=url, ld=ld, main=main, nav='home',
                 og=(og, 1200, 630, f'Illustration de la thématique {t["name"]}'))
 
@@ -238,7 +238,8 @@ def card_page(c):
          "about": {"@type": "Person", "name": "David Lisnard"}, "breadcrumb": {"@id": url + "#fil"}},
         crumbs(url, (t['name'], turl), (c['title'], url))]}
     impact = f'<section class="impact"><h2>Impact</h2><p>{e(c["impact"])}</p></section>' if c.get('impact') else ''
-    main = f'''<a class="back" href="/thematiques/{t['slug']}">← {e(t['name'])}</a>
+    retour = lambda extra='': f'''<nav class="back-nav{extra}" aria-label="Retour"><a class="back" href="/thematiques/{t['slug']}">← Retour à la thématique « {e(t['name'])} »</a><a class="back back-home" href="/">Retour aux thématiques</a></nav>'''
+    main = f'''{retour()}
       <article class="detail-grid">
         <div class="detail-picture" data-title="{e(c['title'])}"><figure class="card-visual"><img src="/assets/cards/{c['file']}.webp?v={REV}" alt="{e(c['title'])}. Statut : {e(c['statusText'])}." width="1080" height="1620" fetchpriority="high"></figure>{actions(c)}</div>
         <div class="detail-copy"><p class="card-tag"><span class="badge {c['status']}">{e(c['statusText'])}</span> {e(c['tag'])}</p><h1>{e(c['title'])}</h1><p>{e(c['body'])}</p>{impact}<p class="card-source">Source : <a href="{e(c['source']['url'])}" target="_blank" rel="noopener noreferrer">{e(c['source']['name'])} ↗</a></p>
@@ -248,7 +249,7 @@ def card_page(c):
           </section>
         </div>
       </article>
-      <a class="back back-bottom" href="/thematiques/{t['slug']}">← {e(t['name'])}</a>'''
+      {retour(' back-bottom')}'''
     return page(title=title, desc=desc, url=url, ld=ld, main=main, nav='fiches', og_type='article',
                 og=(f'{ROOT}/assets/img/og/cartes/{c["file"]}.jpg', 1200, 630, f'{c["title"]}. Statut : {c["statusText"]}.'))
 
@@ -264,12 +265,12 @@ def cartes_page():
          "mainEntity": {"@type": "ItemList", "numberOfItems": N, "itemListElement": [
              {"@type": "ListItem", "position": i + 1, "name": c['title'], "url": f'{ROOT}/cartes/{c["id"]}'} for i, c in enumerate(CARDS)]}},
         crumbs(url, ('Les cartes', url))]}
-    main = f'''<a class="back" href="/">← Retour aux thématiques</a>
+    main = f'''<a class="back back-home" href="/">Retour aux thématiques</a>
       <div class="page-heading"><p class="eyebrow">La collection</p><h1 class="page-title">Les cartes à partager</h1><p>{N} cartes, classées par thématique. Les réalisations, les actions en cours et les propositions restent distinctes.</p></div>
       <div class="section-head">{filters(CARDS, static=False)}{search("Rechercher une carte…")}</div>
       <div class="cards-grid collection-grid">{''.join(thumb(c, i) for i, c in enumerate(CARDS))}</div>
       <div id="cards-empty" hidden>{empty("Aucune carte pour cette sélection", "Modifiez le statut ou effacez votre recherche.")}</div>
-      <a class="back back-bottom" href="/">← Retour aux thématiques</a>'''
+      <a class="back back-home back-bottom" href="/">Retour aux thématiques</a>'''
     return page(title=CARTES_TITLE, desc=CARTES_DESC, url=url, ld=ld, main=main, nav='fiches', scripts=('data', 'app', 'cartes'),
                 tail='\n  <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>')
 
@@ -282,7 +283,7 @@ def about_page():
         {"@type": "AboutPage", "@id": url, "url": url, "name": ABOUT_TITLE, "description": ABOUT_DESC, "inLanguage": "fr-FR",
          "dateModified": ABOUT_DATE, "isPartOf": {"@type": "WebSite", "name": "David l’a fait", "url": BASE}, "breadcrumb": {"@id": url + "#fil"}},
         crumbs(url, ('À propos', url))]}
-    main = f'<a class="back" href="/">← Retour aux thématiques</a>{ABOUT}'
+    main = f'<a class="back back-home" href="/">Retour aux thématiques</a>{ABOUT}'
     return page(title=ABOUT_TITLE, desc=ABOUT_DESC, url=url, ld=ld, main=main, nav='about')
 
 # ---------- Accueil ----------
