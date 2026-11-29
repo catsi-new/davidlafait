@@ -11,8 +11,9 @@ def today():
     try:
         from zoneinfo import ZoneInfo; return datetime.datetime.now(ZoneInfo('Europe/Paris')).date().isoformat()
     except Exception: return datetime.date.today().isoformat()
-def update(path, data):
-    """Met à jour dates.json : une date ne change que si l'empreinte du contenu change."""
+def update(path, data, pages=None):
+    """Met à jour dates.json : une date ne change que si l'empreinte du contenu change.
+    pages : {clé: (contenu, date initiale)} pour les pages fixes (ex. à propos)."""
     store = json.load(open(path)) if os.path.exists(path) else {'themes': {}, 'cards': {}}
     changed = []
     for c in data['cards']:
@@ -21,5 +22,9 @@ def update(path, data):
     for t in data['themes']:
         s = theme_sig(t, [c for c in data['cards'] if c['theme'] == t['slug']]); cur = store['themes'].get(t['slug'])
         if not cur or cur['hash'] != s: store['themes'][t['slug']] = {'hash': s, 'date': today()}; changed.append(t['slug'])
+    for key, (content, seed) in (pages or {}).items():
+        s = h(content); cur = store.setdefault('pages', {}).get(key)
+        if not cur: store['pages'][key] = {'hash': s, 'date': seed or today()}
+        elif cur['hash'] != s: store['pages'][key] = {'hash': s, 'date': today()}; changed.append(key)
     json.dump(store, open(path, 'w'), ensure_ascii=False, indent=1, sort_keys=True); open(path, 'a').write('\n')
     return store, changed
