@@ -1,1 +1,14 @@
-{"jours": {}}
+{
+ "jours": {
+  "1": {
+   "image": "jour-01.png",
+   "affichage": "jour-01.webp",
+   "alt": "La magie de Noël à Cannes",
+   "titre": "La magie de Noël à Cannes",
+   "source": {
+    "nom": "Vidéo de René Tombarel (Facebook)",
+    "url": "https://www.facebook.com/reel/29876284365309953"
+   }
+  }
+ }
+}

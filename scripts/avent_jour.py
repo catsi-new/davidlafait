@@ -33,7 +33,7 @@ nom = f'jour-{a.jour:02d}'
 m = json.loads(MANIF.read_text()) if MANIF.exists() else {'jours': {}}
 e = m['jours'].get(str(a.jour), {})
 if a.image:
-    im = Image.open(a.image).convert('RGB')
+    im = Image.open(a.image).convert('RGBA')
     im.save(DOSSIER / f'{nom}.png', optimize=True)
     w = 720; im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).save(DOSSIER / f'{nom}.webp', quality=86)
     e['image'] = f'{nom}.png'; e['affichage'] = f'{nom}.webp'
@@ -59,10 +59,10 @@ from PIL import ImageDraw, ImageFont, ImageFilter
 og = Image.new('RGB', (1200, 630), (36, 54, 95))
 fond = Image.open(RACINE / 'assets/avent/maison.webp').convert('RGB').resize((1200, 1600)).crop((0, 300, 1200, 930)).filter(ImageFilter.GaussianBlur(18))
 og = Image.blend(og, fond, 0.35)
-carte = Image.open(DOSSIER / f'{nom}.webp').convert('RGB')
+carte = Image.open(DOSSIER / f'{nom}.webp').convert('RGBA')
 h = 570; w = round(carte.width * h / carte.height)
 if w > 520: w = 520; h = round(carte.height * w / carte.width)
-og.paste(carte.resize((w, h), Image.LANCZOS), (40, (630 - h) // 2))
+cr = carte.resize((w, h), Image.LANCZOS); og.paste(cr, (40, (630 - h) // 2), cr)
 d = ImageDraw.Draw(og)
 F = RACINE / 'scripts/fonts/nunito-900.ttf'
 f1, f2, f3 = ImageFont.truetype(str(F), 26), ImageFont.truetype(str(F), 50), ImageFont.truetype(str(RACINE / 'assets/fonts/tubqal-regular.otf'), 26)
