@@ -9,6 +9,66 @@
     "nom": "Vidéo de René Tombarel (Facebook)",
     "url": "https://www.facebook.com/reel/29876284365309953"
    }
+  },
+  "2": {
+   "image": "jour-02.png",
+   "affichage": "jour-02.webp",
+   "alt": "Le footing d’inspection",
+   "titre": "Le footing d’inspection",
+   "source": {
+    "nom": "Vidéo de la Ville de Cannes (Facebook)",
+    "url": "https://www.facebook.com/reel/26335822229431022"
+   }
+  },
+  "3": {
+   "image": "jour-03.png",
+   "affichage": "jour-03.webp",
+   "alt": "Le goût du risque commerçant",
+   "titre": "Le goût du risque commerçant",
+   "source": {
+    "nom": "Empreintes, Le Figaro (YouTube, à 2 min 33)",
+    "url": "https://youtu.be/HAPGJIdAR3g?t=153"
+   }
+  },
+  "4": {
+   "image": "jour-04.png",
+   "affichage": "jour-04.webp",
+   "alt": "180 défibrillateurs dans l’espace public",
+   "titre": "180 défibrillateurs dans l’espace public",
+   "source": {
+    "nom": "Cannes Soleil",
+    "url": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannesoleil/Archives%20Cannesoleil/Cannesoleil%20-%20Ann%C3%A9e%202024/N%C2%B0249%20-%20Juin%202024.pdf"
+   }
+  },
+  "5": {
+   "image": "jour-05.png",
+   "affichage": "jour-05.webp",
+   "alt": "Bus à hydrogène à Cannes",
+   "titre": "Des bus qui roulent à l’hydrogène",
+   "source": {
+    "nom": "Hynamics · Cannes Lérins Hydrogène",
+    "url": "https://www.hynamics.com/nos-projets/cannes-lerins-hydrogene"
+   }
+  },
+  "6": {
+   "image": "jour-06.png",
+   "affichage": "jour-06.webp",
+   "alt": "Skatepark face à la mer",
+   "titre": "Un skatepark face à la mer pour la jeunesse.",
+   "source": {
+    "nom": "Ville de Cannes · Équipements Jeunesse",
+    "url": "https://www.facebook.com/share/v/1VEyZGG85e/"
+   }
+  },
+  "7": {
+   "image": "jour-07.png",
+   "affichage": "jour-07.webp",
+   "alt": "Zéro paperasse pour démarrer",
+   "titre": "Zéro paperasse pour démarrer",
+   "source": {
+    "nom": "Livre noir de Nouvelle Énergie",
+    "url": "https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf"
+   }
   }
  }
 }
