@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr" data-base="../" data-jour="12">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#283b66">
+  <title>La fenêtre n° 12 · Le calendrier de l’Avent de David l’a fait</title>
+  <meta name="description" content="Du 1er au 24 décembre, une fenêtre s’ouvre chaque jour sur une facette de David Lisnard : ses passions, ses engagements et ce qui l’anime.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="La fenêtre n° 12 · Le calendrier de l’Avent de David l’a fait">
+  <meta property="og:description" content="Que cache la fenêtre n° 12 ? Ouverture le 12 décembre sur davidlafait.fr.">
+  <meta property="og:url" content="https://www.davidlafait.fr/calendrieravent/12">
+  <meta property="og:image" content="https://www.davidlafait.fr/assets/avent/og/jour-12.jpg">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="La maison du calendrier de l’Avent, la fenêtre n° 12 illuminée">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="David l’a fait">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="La fenêtre n° 12 · Le calendrier de l’Avent de David l’a fait">
+  <meta name="twitter:description" content="Que cache la fenêtre n° 12 ? Ouverture le 12 décembre sur davidlafait.fr.">
+  <meta name="twitter:image" content="https://www.davidlafait.fr/assets/avent/og/jour-12.jpg">
+  <link rel="canonical" href="https://www.davidlafait.fr/calendrieravent/12">
+  <link rel="icon" href="../assets/img/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png"><link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/nunito-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/avent/avent.css?v=3">
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <canvas id="neige" aria-hidden="true"></canvas>
+  <div class="ciel" aria-hidden="true"><div class="etoiles"></div></div>
+
+  <header class="entete">
+    <a class="badge-logo" href="/" title="Retour au site David l’a fait">
+      <img src="../assets/img/logo-david-la-fait.png" alt="David l’a fait" width="64" height="64">
+      <span class="houx" aria-hidden="true"></span>
+    </a>
+    <a class="retour" href="/">Retour au site</a>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="surtitre">Du 1<sup>er</sup> au 24 décembre</p>
+      <h1><span class="h1-haut">Le calendrier de l’Avent</span><span class="h1-marque"><span class="david">David</span> l’a fait<svg class="coche" viewBox="0 0 60 40" aria-hidden="true"><path d="M6 22 L20 34" stroke="#8fc6e8" stroke-width="8" stroke-linecap="round" fill="none"/><path d="M20 34 L54 6" stroke="#f0a3c0" stroke-width="8" stroke-linecap="round" fill="none"/></svg></span></h1>
+      <p class="chapo">Chaque jour, une fenêtre s’ouvre sur une facette de David Lisnard : ses passions, ses engagements et ce qui l’anime.</p>
+      <p class="compte" id="compte" aria-live="polite"></p>
+    </section>
+
+    <section class="scene" aria-label="La maison du calendrier">
+      <div class="tableau" id="tableau">
+        <div class="toile" id="toile">
+          <img class="peinture" src="../assets/avent/maison.webp?v=2" width="1086" height="1448" alt="Une maison de conte illuminée dans un jardin enneigé, avec ses sapins, son houx et ses bougies aux fenêtres">
+          <div class="lumieres" id="lumieres" aria-hidden="true"></div>
+          <div class="grille" id="grille"></div>
+        </div>
+      </div>
+    </section>
+
+    <p class="aide">Une nouvelle fenêtre chaque matin. Touchez la fenêtre du jour pour l’ouvrir.</p>
+  </main>
+
+  <footer class="pied">
+    <p>Initiative indépendante · Non officielle. Illustrations non documentaires. <a href="/a-propos">Notre démarche</a> · <a href="/mentions-legales">Mentions légales</a></p>
+    <p><a class="lien-ne" href="https://soutenir.unenouvelleenergie.fr/p/HSQY26M9" target="_blank" rel="noopener">En savoir plus : Nouvelle Énergie ↗</a> · <a href="/cartes">Toutes les cartes ↗</a></p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modale" id="modale" role="dialog" aria-modal="true" aria-labelledby="modale-titre" hidden>
+    <div class="modale-fond" data-fermer></div>
+    <div class="modale-boite">
+      <button class="fermer" type="button" data-fermer aria-label="Fermer">×</button>
+      <p class="modale-jour" id="modale-titre"></p>
+      <div class="media" id="media"></div>
+      <p class="source-jour" id="source-jour" hidden></p>
+      <div class="actions" id="actions"></div>
+      <div class="nav-jours">
+        <button type="button" id="prec" aria-label="Jour précédent">‹</button>
+        <button type="button" id="suiv" aria-label="Jour suivant">›</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/avent/avent.js?v=3"></script>
+</body>
+</html>

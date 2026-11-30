@@ -1,0 +1,24 @@
+name: Calendrier de l'Avent
+# Chaque nuit à 0 h 05 (heure de Paris), du 1er au 26 décembre :
+# l'image de partage d'un jour passé devient celle de sa carte.
+on:
+  schedule:
+    - cron: '5 23 30 11 *'
+    - cron: '5 23 1-25 12 *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/avent_pages.py
+      - run: |
+          if [ -n "$(git status --porcelain calendrieravent)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898599+github-actions[bot]@users.noreply.github.com"
+            git add calendrieravent
+            git commit -m "Calendrier de l'Avent : images de partage du jour"
+            git push
+          fi
