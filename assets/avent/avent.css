@@ -134,9 +134,10 @@ h1{display:flex;flex-direction:column;align-items:center;font-family:var(--displ
   background:radial-gradient(80% 60% at 50% 40%,#3a2f6b,#141b3d);font-family:var(--display);color:#fff;font-size:1.3rem;line-height:1.3}
 .media .attente span{display:block;font-size:4rem;color:var(--or-clair)}
 .media .attente small{display:block;font-family:var(--body);font-size:.95rem;color:#e9dcec;margin-top:10px}
-.actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
-.actions a,.actions button{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;padding:10px 16px;font:700 .92rem var(--body);cursor:pointer;text-decoration:none;
+.actions{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.actions a,.actions button{display:inline-flex;align-items:center;gap:5px;border:0;border-radius:999px;padding:6px 12px;font:600 .8rem var(--body);line-height:1.2;cursor:pointer;text-decoration:none;
   background:var(--creme);color:var(--ink)}
+
 .actions .x{background:#000;color:#fff}
 .nav-jours button{position:fixed;top:50%;width:46px;height:46px;border-radius:50%;border:0;background:#ffffff26;color:#fff;font-size:1.8rem;cursor:pointer;transform:translateY(-50%)}
 .nav-jours button:disabled{opacity:.2;cursor:default}
@@ -163,9 +164,11 @@ body.avec-apercu{padding-top:32px;padding-bottom:36px}
 .h1-marque{display:inline-flex;align-items:center;gap:.12em;font-size:.62em;margin-top:.12em;color:#fff}
 .h1-marque .david{color:#bfe0ff;margin-right:.22em}
 .coche{width:1.15em;height:.8em;margin-left:.1em;filter:drop-shadow(0 0 6px #ffffff55)}
-.source-jour{margin:0;font-size:.9rem;color:#e9dcec;text-align:center;max-width:520px}
-.source-jour a{color:#fff;font-weight:700}
+.source-jour{margin:2px 0 0;font-size:1rem;color:#fff;text-align:center;max-width:560px;padding:9px 18px;border-radius:14px;
+  background:#ffffff1a;border:1.5px solid #f7d67c;box-shadow:0 0 18px #f7d67c33}
+.source-jour a{color:var(--or-clair);font-weight:800;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+.source-jour a:hover,.source-jour a:focus-visible{color:#fff}
 .actions .fb{background:#1877f2;color:#fff}
 .actions .wa{background:#25d366;color:#0b3d1f}
 .actions .ig{background:linear-gradient(45deg,#f9a03f,#e1306c 50%,#8a3ab9);color:#fff}
-.actions .ligne{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;width:100%}
+.actions .ligne{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;width:100%}
