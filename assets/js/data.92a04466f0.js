@@ -1189,6 +1189,21 @@ window.__SITE__ = {
    "file": "david-la-fait-fiche-palais-sans-abri"
   },
   {
+   "id": "telethon",
+   "theme": "solidarite-autonomie",
+   "status": "realise",
+   "statusText": "RÉALISÉ",
+   "tag": "Solidarité et autonomie · Cannes",
+   "title": "Mobiliser Cannes pour la recherche et le Téléthon",
+   "body": "Soutien local récurrent aux bénévoles et aux thérapies géniques contre les maladies rares",
+   "impact": "Des initiatives locales concrètes financent les thérapies géniques pour traiter les maladies rares et soutenir les enfants.",
+   "source": {
+    "name": "Déclaration publique lors de la mobilisation Téléthon à Cannes (extrait vidéo, X / @ReneTombarel)",
+    "url": "https://x.com/ReneTombarel/status/2129171739209089054"
+   },
+   "file": "david-la-fait-fiche-telethon"
+  },
+  {
    "id": "fondation-cara",
    "theme": "solidarite-autonomie",
    "status": "en-cours",
@@ -1553,7 +1568,7 @@ window.__SITE__ = {
   "url": "https://www.davidlafait.fr/",
   "adhesion": "https://soutenir.unenouvelleenergie.fr/p/HSQY26M9",
   "rev": "20261129-seo-b",
-  "updated": "2026-11-29",
-  "updatedText": "29 novembre 2026"
+  "updated": "2026-12-05",
+  "updatedText": "5 décembre 2026"
  }
 };
