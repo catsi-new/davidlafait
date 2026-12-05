@@ -53,17 +53,27 @@
   "6": {
    "image": "jour-06.png",
    "affichage": "jour-06.webp",
-   "alt": "Skatepark face à la mer décoré pour Noël",
+   "alt": "Mobiliser Cannes pour la recherche et le Téléthon",
+   "titre": "Mobiliser Cannes pour la recherche et le Téléthon",
+   "source": {
+    "nom": "Déclaration publique lors de la mobilisation Téléthon à Cannes (extrait vidéo, X / @ReneTombarel)",
+    "url": "https://x.com/ReneTombarel/status/2129171739209089054"
+   }
+  },
+  "7": {
+   "image": "jour-07.png",
+   "affichage": "jour-07.webp",
+   "alt": "Un skatepark face à la mer pour la jeunesse",
    "titre": "Un skatepark face à la mer pour la jeunesse.",
    "source": {
     "nom": "Vidéo de David Lisnard (Facebook)",
     "url": "https://www.facebook.com/reel/1957939931459154"
    }
   },
-  "7": {
-   "image": "jour-07.png",
-   "affichage": "jour-07.webp",
-   "alt": "Une artisane prépare une lanterne de Noël dans son atelier",
+  "8": {
+   "image": "jour-08.png",
+   "affichage": "jour-08.webp",
+   "alt": "Les plus belles vitrines de Noël",
    "titre": "Les plus belles vitrines de Noël",
    "source": {
     "nom": "Mairie de Cannes, Noël à Cannes 2026",
