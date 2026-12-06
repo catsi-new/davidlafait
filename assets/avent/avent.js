@@ -183,6 +183,7 @@
     var src = document.getElementById('source-jour');
     if (d.source && d.source.url) {
       src.innerHTML = 'Source : <a target="_blank" rel="noopener" href="' + d.source.url + '">' + (d.source.nom || 'voir la source') + ' ↗</a>';
+      if (d.source2 && d.source2.url) src.innerHTML += '<br>Autre source : <a target="_blank" rel="noopener" href="' + d.source2.url + '">' + (d.source2.nom || 'voir la source') + '\u00a0↗</a>';
       src.hidden = false;
     } else { src.hidden = true; src.innerHTML = ''; }
     var lib = (n === 25 ? 'La porte du 25 décembre' : 'La fenêtre du ' + (n === 1 ? '1er' : n) + MOIS) + ' du calendrier de l’Avent de David l’a fait';

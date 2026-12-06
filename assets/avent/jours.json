@@ -58,6 +58,10 @@
    "source": {
     "nom": "Déclaration publique lors de la mobilisation Téléthon à Cannes (extrait vidéo, X / @ReneTombarel)",
     "url": "https://x.com/ReneTombarel/status/2129171739209089054"
+   },
+   "source2": {
+    "nom": "Vidéo de la Ville de Cannes (Facebook), 5 décembre 2026",
+    "url": "https://fb.watch/LjXHptg1cg/"
    }
   },
   "7": {
@@ -78,6 +82,46 @@
    "source": {
     "nom": "Mairie de Cannes, Noël à Cannes 2026",
     "url": "https://www.cannes.com/fr/dossiers-cannes-com/annee-2026/noel-a-cannes-2026.html"
+   }
+  },
+  "9": {
+   "image": "jour-09.png",
+   "affichage": "jour-09.webp",
+   "alt": "Maîtriser les mots, comprendre le monde",
+   "titre": "Maîtriser les mots, comprendre le monde.",
+   "source": {
+    "nom": "Ville de Cannes, rentrée 2026-2027",
+    "url": "https://www.cannes.com/fr/dossiers-cannes-com/annee-2026/rentree-scolaire-2026-2027/la-municipalite-renforce-l-apprentissage-des-langues.html"
+   }
+  },
+  "10": {
+   "image": "jour-10.png",
+   "affichage": "jour-10.webp",
+   "alt": "100 % éducation artistique",
+   "titre": "100 % éducation artistique",
+   "source": {
+    "nom": "Mairie de Cannes, éducation artistique et culturelle, rentrée 2026-2027",
+    "url": "https://www.cannes.com/fr/dossiers-cannes-com/annee-2026/rentree-scolaire-2026-2027/l-eac-pilier-de-la-politique-educative-de-la-municipalite.html"
+   }
+  },
+  "11": {
+   "image": "jour-11.png",
+   "affichage": "jour-11.webp",
+   "alt": "L’économie selon Astérix",
+   "titre": "L’économie selon Astérix",
+   "source": {
+    "nom": "Empreintes, Le Figaro (YouTube, à 6 min 53)",
+    "url": "https://youtu.be/HAPGJIdAR3g?t=413"
+   }
+  },
+  "12": {
+   "image": "jour-12.png",
+   "affichage": "jour-12.webp",
+   "alt": "Un dimanche entre Nougaro et Rachmaninov",
+   "titre": "Un dimanche entre Nougaro et Rachmaninov",
+   "source": {
+    "nom": "Nouvelle Énergie (Instagram), 7 octobre 2025",
+    "url": "https://www.instagram.com/reels/DPgoVS8AEUa/"
    }
   }
  }

@@ -180,7 +180,7 @@ def theme_page(t, cards):
     og = f'{ROOT}/assets/img/og/{t["slug"]}.jpg'
     iso = theme_date(t['slug'])
     grid = ''.join(thumb(c, i) for i, c in enumerate(cards))
-    texts = ''.join(f'''<section class="card-text"><p class="card-tag"><span class="badge {c['status']}">{e(c['statusText'])}</span> {e(c['tag'])}</p><h3><a href="/cartes/{c['id']}">{e(c['title'])}</a></h3><p>{e(c['body'])}</p>{f'<p><strong>Impact :</strong> {e(c["impact"])}</p>' if c.get('impact') else ''}<p class="card-source">Source : <a href="{e(c['source']['url'])}" target="_blank" rel="noopener noreferrer">{e(c['source']['name'])} ↗</a></p></section>''' for c in cards)
+    texts = ''.join(f'''<section class="card-text"><p class="card-tag"><span class="badge {c['status']}">{e(c['statusText'])}</span> {e(c['tag'])}</p><h3><a href="/cartes/{c['id']}">{e(c['title'])}</a></h3><p>{e(c['body'])}</p>{f'<p><strong>Impact :</strong> {e(c["impact"])}</p>' if c.get('impact') else ''}<p class="card-source">Source : <a href="{e(c['source']['url'])}" target="_blank" rel="noopener noreferrer">{e(c['source']['name'])} ↗</a></p>{f'<p class="card-source">Autre source : <a href="{e(c["source2"]["url"])}" target="_blank" rel="noopener noreferrer">{e(c["source2"]["name"])} ↗</a></p>' if c.get('source2') else ''}</section>''' for c in cards)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": url, "url": url, "name": h1, "description": desc, "inLanguage": "fr-FR",
          "dateModified": iso, "image": og, "isPartOf": {"@type": "WebSite", "name": "David l’a fait", "url": BASE},
@@ -242,7 +242,7 @@ def card_page(c):
     main = f'''{retour()}
       <article class="detail-grid">
         <div class="detail-picture" data-title="{e(c['title'])}"><figure class="card-visual"><img src="/assets/cards/{c['file']}.webp?v={REV}" alt="{e(c['title'])}. Statut : {e(c['statusText'])}." width="1080" height="1620" fetchpriority="high"></figure>{actions(c)}</div>
-        <div class="detail-copy"><p class="card-tag"><span class="badge {c['status']}">{e(c['statusText'])}</span> {e(c['tag'])}</p><h1>{e(c['title'])}</h1><p>{e(c['body'])}</p>{impact}<p class="card-source">Source : <a href="{e(c['source']['url'])}" target="_blank" rel="noopener noreferrer">{e(c['source']['name'])} ↗</a></p>
+        <div class="detail-copy"><p class="card-tag"><span class="badge {c['status']}">{e(c['statusText'])}</span> {e(c['tag'])}</p><h1>{e(c['title'])}</h1><p>{e(c['body'])}</p>{impact}<p class="card-source">Source : <a href="{e(c['source']['url'])}" target="_blank" rel="noopener noreferrer">{e(c['source']['name'])} ↗</a></p>{f'<p class="card-source">Autre source : <a href="{e(c["source2"]["url"])}" target="_blank" rel="noopener noreferrer">{e(c["source2"]["name"])} ↗</a></p>' if c.get('source2') else ''}
           <section class="detail-section"><h2>Dans la même thématique</h2>
             <div class="theme-chapo"><a href="/thematiques/{t['slug']}" tabindex="-1" aria-hidden="true"><img src="/{t['image'].lstrip('/')}?v={REV}" width="600" height="600" alt="" loading="lazy"></a><div><h3><a href="/thematiques/{t['slug']}">{e(t['name'])}</a></h3><p class="fil">{e(t['fil'])}</p></div></div>
             <ul class="meme-theme">{lst}</ul>
