@@ -123,6 +123,80 @@
     "nom": "Nouvelle Énergie (Instagram), 7 octobre 2025",
     "url": "https://www.instagram.com/reels/DPgoVS8AEUa/"
    }
+  },
+  "13": {
+   "image": "jour-13.png",
+   "affichage": "jour-13.webp",
+   "alt": "Au conseil du Hellfest",
+   "titre": "Au conseil du Hellfest",
+   "source": {
+    "nom": "Hard Rock Mag, 29 novembre 2026",
+    "url": "https://www.hardrockmag.fr/david-lisnard-a-quitte-le-conseil-dadministration-du-hellfest/"
+   }
+  },
+  "14": {
+   "image": "jour-14.png",
+   "affichage": "jour-14.webp",
+   "alt": "L’extase en Méditerranée",
+   "titre": "L’extase en Méditerranée",
+   "source": {
+    "nom": "Entretien LEGEND (YouTube, à 34 min 02)",
+    "url": "https://www.youtube.com/watch?v=QewzTTc-VPQ&t=2042s"
+   }
+  },
+  "15": {
+   "image": "jour-15.png",
+   "affichage": "jour-15.webp",
+   "alt": "Casse-Noisette et ballon rond",
+   "titre": "Casse-Noisette et ballon rond",
+   "source": {
+    "nom": "Empreintes, Le Figaro (YouTube, à 5 min 05)",
+    "url": "https://youtu.be/HAPGJIdAR3g?t=305"
+   },
+   "source2": {
+    "nom": "Nice-Matin, portrait de David Lisnard",
+    "url": "https://www.nicematin.com/societe/jeunesse/portrait-david-lisnard-j-ai-toujours-ete-curieux-137136"
+   }
+  },
+  "16": {
+   "image": "jour-16.png",
+   "affichage": "jour-16.webp",
+   "alt": "Les gants de Mike Tyson",
+   "titre": "Les gants de Mike Tyson",
+   "source": {
+    "nom": "Empreintes, Le Figaro (YouTube, à 34 min 32)",
+    "url": "https://youtu.be/HAPGJIdAR3g?t=2072"
+   }
+  },
+  "17": {
+   "image": "jour-17.png",
+   "affichage": "jour-17.webp",
+   "alt": "L’endurance du marathonien",
+   "titre": "L’endurance du marathonien",
+   "source": {
+    "nom": "Empreintes, Le Figaro (YouTube, à 9 min 26)",
+    "url": "https://youtu.be/HAPGJIdAR3g?t=566"
+   }
+  },
+  "18": {
+   "image": "jour-18.png",
+   "affichage": "jour-18.webp",
+   "alt": "Odysséa : courir contre le cancer",
+   "titre": "Odysséa : courir contre le cancer",
+   "source": {
+    "nom": "David Lisnard (Instagram), 2026",
+    "url": "https://www.instagram.com/reels/De6mJmTt8BG/"
+   }
+  },
+  "19": {
+   "image": "jour-19.png",
+   "affichage": "jour-19.webp",
+   "alt": "Le Palais des festivals ouvert aux sans-abri",
+   "titre": "Le Palais des festivals ouvert aux sans-abri",
+   "source": {
+    "nom": "Il se passe quelque chose (Facebook), 23 novembre 2026",
+    "url": "https://www.facebook.com/reel/1821416695571883"
+   }
   }
  }
 }
