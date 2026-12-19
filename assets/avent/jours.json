@@ -197,6 +197,64 @@
     "nom": "Il se passe quelque chose (Facebook), 23 novembre 2026",
     "url": "https://www.facebook.com/reel/1821416695571883"
    }
+  },
+  "20": {
+   "image": "jour-20.png",
+   "affichage": "jour-20.webp",
+   "alt": "Soigner les animaux des sans-abri",
+   "titre": "Soigner les animaux des sans-abri",
+   "source": {
+    "nom": "France 3 Côte d’Azur, 24 septembre 2024",
+    "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/cannes/meme-a-la-rue-je-prendrai-toujours-soin-de-mon-chien-une-vaccination-pour-les-animaux-de-compagnie-des-personnes-demunies-3037247.html"
+   },
+   "source2": {
+    "nom": "Mairie de Cannes, plan d’action pour le bien-être animal",
+    "url": "https://www.cannes.com/fr/index/actualites/annee-2024/mai/le-nouveau-plan-d-action-pour-le-bien-etre-animal.html"
+   }
+  },
+  "21": {
+   "image": "jour-21.png",
+   "affichage": "jour-21.webp",
+   "alt": "Protéger en urgence les femmes victimes de violences",
+   "titre": "Protéger en urgence les femmes victimes de violences",
+   "source": {
+    "nom": "Mairie de Cannes, dispositif municipal d’aide d’urgence",
+    "url": "https://www.cannes.com/fr/index/actualites/annee-2024/novembre/la-mairie-de-cannes-poursuit-son-engagement-en-faveur-des-femmes-en-grande-difficulte-sociale.html"
+   }
+  },
+  "22": {
+   "image": "jour-22.png",
+   "affichage": "jour-22.webp",
+   "alt": "Mozart et la beauté",
+   "titre": "Mozart et la beauté",
+   "source": {
+    "nom": "Empreintes, Le Figaro (YouTube, à 52 min 33)",
+    "url": "https://youtu.be/HAPGJIdAR3g?t=3153"
+   }
+  },
+  "23": {
+   "image": "jour-23.png",
+   "affichage": "jour-23.webp",
+   "alt": "La promesse du petit garçon",
+   "titre": "La promesse du petit garçon",
+   "source": {
+    "nom": "Empreintes, Le Figaro (YouTube, à 53 min 35)",
+    "url": "https://youtu.be/HAPGJIdAR3g?t=3215"
+   },
+   "source2": {
+    "nom": "Le Monde, 29 novembre 2026",
+    "url": "https://www.lemonde.fr/politique/article/2026/11/29/pourquoi-on-ne-pourrait-pas-etre-de-droite-et-aimer-le-punk-comment-david-lisnard-a-fait-de-la-culture-un-outil-de-promotion-politique_6816239_823448.html"
+   }
+  },
+  "24": {
+   "image": "jour-24.png",
+   "affichage": "jour-24.webp",
+   "alt": "La nuit de l’espérance",
+   "titre": "La nuit de l’espérance",
+   "source": {
+    "nom": "Empreintes, Le Figaro (YouTube, à 48 min 06)",
+    "url": "https://youtu.be/HAPGJIdAR3g?t=2886"
+   }
   }
  }
 }
