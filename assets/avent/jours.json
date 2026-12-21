@@ -225,11 +225,15 @@
   "22": {
    "image": "jour-22.png",
    "affichage": "jour-22.webp",
-   "alt": "Mozart et la beauté",
-   "titre": "Mozart et la beauté",
+   "alt": "Émancipation par la création",
+   "titre": "Émancipation par la création",
    "source": {
     "nom": "Empreintes, Le Figaro (YouTube, à 52 min 33)",
     "url": "https://youtu.be/HAPGJIdAR3g?t=3153"
+   },
+   "source2": {
+    "nom": "Vidéo de la Ville de Cannes (Facebook), juillet 2025",
+    "url": "https://www.facebook.com/share/r/1AMyJeLSkr/?mibextid=wwXIfr"
    }
   },
   "23": {
