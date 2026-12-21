@@ -244,10 +244,6 @@
    "source": {
     "nom": "Empreintes, Le Figaro (YouTube, à 53 min 35)",
     "url": "https://youtu.be/HAPGJIdAR3g?t=3215"
-   },
-   "source2": {
-    "nom": "Le Monde, 29 novembre 2026",
-    "url": "https://www.lemonde.fr/politique/article/2026/11/29/pourquoi-on-ne-pourrait-pas-etre-de-droite-et-aimer-le-punk-comment-david-lisnard-a-fait-de-la-culture-un-outil-de-promotion-politique_6816239_823448.html"
    }
   },
   "24": {
@@ -258,6 +254,16 @@
    "source": {
     "nom": "Empreintes, Le Figaro (YouTube, à 48 min 06)",
     "url": "https://youtu.be/HAPGJIdAR3g?t=2886"
+   }
+  },
+  "25": {
+   "image": "jour-25.png",
+   "affichage": "jour-25.webp",
+   "alt": "On fête Noël tous ensemble",
+   "titre": "On fête Noël tous ensemble",
+   "source": {
+    "nom": "Gala, d’après Nice-Matin, 28 novembre 2026",
+    "url": "https://www.gala.fr/politique/david-lisnard-a-la-tete-d-une-famille-recomposee-epanouie-sa-fille-mathilde-se-confie-on-fete-encore-noel-et-les-anniversaires-tous-ensemble-20261128"
    }
   }
  }
